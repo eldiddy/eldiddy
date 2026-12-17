@@ -1,17 +1,5 @@
-# Hola! Soy Sebastián Calderón 👋
-
----
-
-- 🎓 Soy estudiante de **5to año de Ingeniería Civil Eléctrica ⚡** en la Universidad de Chile.  
-- 🔭 Siempre me gustó la idea de una doble titulación; primero lo intenté con Astronomía, pero luego descubrí que mi verdadera pasión estaba en **la ciencia de datos**.  
-- 💻 Esto lo descubri el verano pasado, cuando realicé mi primera práctica profesional en el **Advanced Mining Technology Center (AMTC)**, lugar donde trabajo hasta el dia de hoy.  
-- 📚 Me interesan los proyectos relacionados al **Machine Learning** y **Deep Learning**. 
-- 🤖 Además, me gusta mucho la **Robótica**, he trabajado con **Gazebo** y **Rviz**,integrandolos con las nuevas versiones de ROS2. El semestre pasado trabaje en el desarrollo de la simulación de una aspiradora robot!  
-- 🎮 En mi vida externa a la ciencia de datos, tengo varios hobbies: **Pokémon TCG**, **Mangas & Anime**, **Cine** (Buxefiano Promedio).  
-
----
-
-## 🧠 Knowledge Base
+## Sebastián Calderón
+Estudiante de 6to año de Ingeniería Civil Eléctrica en la Universidad de Chile.  
 
 ### 🔹 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -32,9 +20,5 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
----
-
-## 📫 Cómo contactarme
-- ✉️ Email: *s.calderon.a@ug.uchile.cl*  
----
+✉️ Email: *s.calderon.a@ug.uchile.cl*  
 
