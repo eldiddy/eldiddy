@@ -1,6 +1,10 @@
 ## Sebastián Calderón
 Estudiante de 6to año de Ingeniería Civil Eléctrica en la Universidad de Chile.  
 
+### 🔹 Proyectos destacados
+- **[AnyLoc for mobile robots](https://github.com/eldiddy/anyloc)**: reproducción independiente de AnyLoc (DINOv2 + VLAD) con re-ranking por verificación geométrica (SIFT/XFeat), visor web y nodos ROS 2, evaluada en benchmarks públicos y en recorridos grabados con una ZED X sobre un Husarion Panther. Python · PyTorch · OpenCV · ROS 2.
+- **[El Aspirante (EL5206)](https://github.com/eldiddy/aspirante)**: planificación de cobertura para un TurtleBot3 en Gazebo, con frente de onda BFS sobre el mapa de ocupación y navegación con AMCL y move_base. ROS · Python · C++.
+
 ### 🔹 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
