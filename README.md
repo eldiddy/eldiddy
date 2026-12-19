@@ -41,12 +41,12 @@ I study Electrical Engineering and an MSc in Data Science at **Universidad de Ch
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/eldiddy/aspirante">
-    <img src="https://raw.githubusercontent.com/eldiddy/aspirante/main/map/aspirante_test1.jpg" alt="Occupancy map of the rectangular test room used for coverage planning" />
+    <img src="https://raw.githubusercontent.com/eldiddy/aspirante/main/docs/media/apartment.gif" alt="Simulated robot vacuum sweeping a furnished apartment; the swept floor turns green" />
   </a>
   <h3><a href="https://github.com/eldiddy/aspirante">El Aspirante</a></h3>
-  Coverage path planning for a simulated robot vacuum (course project, EL5206). A TurtleBot3 maps a room with GMapping, localizes with AMCL and follows waypoints from my own BFS-wavefront coverage planner through <code>move_base</code>.
+  Coverage path planning for a simulated robot vacuum (EL5206 course project, extended). My BFS-wavefront planner, ported to ROS 2 Jazzy, sends sweep lanes to Nav2 in five furnished Gazebo houses of increasing difficulty; a monitor measures the floor swept at the true pose: 80–87% of the reachable floor, one run per house.
   <br/><br/>
-  <img src="https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white" /> <img src="https://img.shields.io/badge/Gazebo-4A6332?style=flat-square" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" /> <img src="https://img.shields.io/badge/Nav2-8A5634?style=flat-square" /> <img src="https://img.shields.io/badge/Gazebo-4A6332?style=flat-square" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
 </td>
 </tr>
 </table>
